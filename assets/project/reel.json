@@ -1,0 +1,64 @@
+[
+  {
+    "style": "great-wave",
+    "at": 0,
+    "transition": "cut",
+    "speed": 1.42
+  },
+  {
+    "style": "sakura",
+    "at": 1.5,
+    "transition": "wipe",
+    "speed": 1.42
+  },
+  {
+    "style": "rain-city",
+    "at": 3,
+    "transition": "iris",
+    "speed": 1.42
+  },
+  {
+    "style": "sunset-grid",
+    "at": 4.5,
+    "transition": "cut",
+    "speed": 1.42
+  },
+  {
+    "style": "saturn",
+    "at": 6,
+    "transition": "fade",
+    "speed": 1.42
+  },
+  {
+    "style": "chrome",
+    "at": 7.5,
+    "transition": "cut",
+    "speed": 1.42
+  },
+  {
+    "style": "wave-cubes",
+    "at": 9,
+    "transition": "wipe",
+    "speed": 1.42
+  },
+  {
+    "style": "silk-flow",
+    "at": 10.5,
+    "transition": "iris",
+    "speed": 1.42
+  },
+  {
+    "style": "bauhaus",
+    "at": 12,
+    "transition": "cut",
+    "speed": 1.42
+  },
+  {
+    "style": "kinetic",
+    "at": 13.5,
+    "transition": "fade",
+    "speed": 1.42,
+    "title": "C2V",
+    "subtitle": "CODE   /   MOTION"
+  }
+]

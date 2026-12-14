@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code2Video 233"
+  short_description: "64 套动态风格，用代码自绘 2D、建模 3D、编排转场与配乐并输出成片"
+  default_prompt: "使用 $skill233-code2video 制作一段原创视频，缺失的素材直接用代码绘制或建模，按指定画幅和帧率交付成片及可重渲染工程。"

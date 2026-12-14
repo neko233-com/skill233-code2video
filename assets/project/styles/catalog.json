@@ -1,0 +1,898 @@
+{
+  "mist-peaks": {
+    "name": "云峰水墨",
+    "family": "landscape",
+    "series": "山水绘卷",
+    "variant": 0,
+    "music": "ambient",
+    "palette": [
+      "#ede8d7",
+      "#99acaa",
+      "#476773",
+      "#d55532",
+      "#102c3d"
+    ]
+  },
+  "jade-river": {
+    "name": "青绿金箔",
+    "family": "landscape",
+    "series": "山水绘卷",
+    "variant": 1,
+    "music": "ambient",
+    "palette": [
+      "#f1dfb2",
+      "#84b09c",
+      "#176568",
+      "#d6a546",
+      "#0c3541"
+    ]
+  },
+  "moon-gate": {
+    "name": "月门竹影",
+    "family": "landscape",
+    "series": "山水绘卷",
+    "variant": 2,
+    "music": "ambient",
+    "palette": [
+      "#0c2531",
+      "#2c646a",
+      "#75b6a1",
+      "#e3b669",
+      "#f9eed2"
+    ]
+  },
+  "crane-dawn": {
+    "name": "朱日飞鹤",
+    "family": "landscape",
+    "series": "山水绘卷",
+    "variant": 3,
+    "music": "ambient",
+    "palette": [
+      "#fce5bb",
+      "#eba278",
+      "#9a462f",
+      "#d93822",
+      "#401b20"
+    ]
+  },
+  "great-wave": {
+    "name": "木刻浪潮",
+    "family": "tide",
+    "series": "海域光影",
+    "variant": 0,
+    "music": "tide",
+    "palette": [
+      "#f5e4c8",
+      "#35658c",
+      "#163966",
+      "#d95b38",
+      "#fff8e2"
+    ]
+  },
+  "deep-blue": {
+    "name": "深蓝鲸落",
+    "family": "tide",
+    "series": "海域光影",
+    "variant": 1,
+    "music": "tide",
+    "palette": [
+      "#030c24",
+      "#07477d",
+      "#1292af",
+      "#78f9ef",
+      "#ebfffb"
+    ]
+  },
+  "coral": {
+    "name": "礁石花园",
+    "family": "tide",
+    "series": "海域光影",
+    "variant": 2,
+    "music": "tide",
+    "palette": [
+      "#30183e",
+      "#085185",
+      "#199bba",
+      "#ff7468",
+      "#ffdeb0"
+    ]
+  },
+  "iceberg": {
+    "name": "极地漂流",
+    "family": "tide",
+    "series": "海域光影",
+    "variant": 3,
+    "music": "tide",
+    "palette": [
+      "#143466",
+      "#419cc0",
+      "#5adce5",
+      "#c5fff1",
+      "#fff8de"
+    ]
+  },
+  "rain-city": {
+    "name": "雨夜霓虹",
+    "family": "metro",
+    "series": "未来城市",
+    "variant": 0,
+    "music": "pulse",
+    "palette": [
+      "#070622",
+      "#21144d",
+      "#663fbb",
+      "#ff3c82",
+      "#5bf9ff"
+    ]
+  },
+  "sunset-grid": {
+    "name": "合成器公路",
+    "family": "metro",
+    "series": "未来城市",
+    "variant": 1,
+    "music": "pulse",
+    "palette": [
+      "#160d3d",
+      "#54238a",
+      "#ef4098",
+      "#ff9668",
+      "#37f4ff"
+    ]
+  },
+  "tower-block": {
+    "name": "都市剪影",
+    "family": "metro",
+    "series": "未来城市",
+    "variant": 2,
+    "music": "pulse",
+    "palette": [
+      "#f9df87",
+      "#b98445",
+      "#823c33",
+      "#20283c",
+      "#fff8cc"
+    ]
+  },
+  "mono-street": {
+    "name": "黑色电影",
+    "family": "metro",
+    "series": "未来城市",
+    "variant": 3,
+    "music": "pulse",
+    "palette": [
+      "#0e0f18",
+      "#343646",
+      "#717887",
+      "#e7443a",
+      "#e6edea"
+    ]
+  },
+  "saturn": {
+    "name": "土星环",
+    "family": "cosmos",
+    "series": "天体观测",
+    "variant": 0,
+    "music": "drift",
+    "palette": [
+      "#0c1029",
+      "#302b62",
+      "#ad79da",
+      "#ec8f70",
+      "#ffebbb"
+    ]
+  },
+  "eclipse": {
+    "name": "日全食",
+    "family": "cosmos",
+    "series": "天体观测",
+    "variant": 1,
+    "music": "drift",
+    "palette": [
+      "#050710",
+      "#291526",
+      "#a53a19",
+      "#ff7417",
+      "#ffe9a8"
+    ]
+  },
+  "binary": {
+    "name": "双星潮汐",
+    "family": "cosmos",
+    "series": "天体观测",
+    "variant": 2,
+    "music": "drift",
+    "palette": [
+      "#0c0825",
+      "#29216d",
+      "#8862ff",
+      "#32e2fd",
+      "#ffd1ee"
+    ]
+  },
+  "comet": {
+    "name": "流星群",
+    "family": "cosmos",
+    "series": "天体观测",
+    "variant": 3,
+    "music": "drift",
+    "palette": [
+      "#100f36",
+      "#4c417e",
+      "#a673bb",
+      "#ff8f9a",
+      "#ffe4b5"
+    ]
+  },
+  "lotus": {
+    "name": "睡莲画池",
+    "family": "botanic",
+    "series": "花植插画",
+    "variant": 0,
+    "music": "pluck",
+    "palette": [
+      "#133a3e",
+      "#25645b",
+      "#84b55e",
+      "#fd9385",
+      "#fff3cf"
+    ]
+  },
+  "ginkgo": {
+    "name": "银杏手札",
+    "family": "botanic",
+    "series": "花植插画",
+    "variant": 1,
+    "music": "pluck",
+    "palette": [
+      "#fdf1cd",
+      "#ecb853",
+      "#cb6921",
+      "#7c3428",
+      "#142b32"
+    ]
+  },
+  "sakura": {
+    "name": "落樱纸扇",
+    "family": "botanic",
+    "series": "花植插画",
+    "variant": 2,
+    "music": "pluck",
+    "palette": [
+      "#291732",
+      "#813958",
+      "#d15272",
+      "#fbb19e",
+      "#fff2d9"
+    ]
+  },
+  "fern": {
+    "name": "蕨类图谱",
+    "family": "botanic",
+    "series": "花植插画",
+    "variant": 3,
+    "music": "pluck",
+    "palette": [
+      "#0e2724",
+      "#20644d",
+      "#91bb58",
+      "#d1dd88",
+      "#f6edc1"
+    ]
+  },
+  "aurora": {
+    "name": "极光帷幕",
+    "family": "fields",
+    "series": "数学生成",
+    "variant": 0,
+    "music": "drift",
+    "palette": [
+      "#020f23",
+      "#0c364f",
+      "#117684",
+      "#50ffc1",
+      "#d1fcff"
+    ]
+  },
+  "contour": {
+    "name": "地形等高",
+    "family": "fields",
+    "series": "数学生成",
+    "variant": 1,
+    "music": "drift",
+    "palette": [
+      "#0d1825",
+      "#30506a",
+      "#4e91a4",
+      "#ffd64d",
+      "#b8f5ed"
+    ]
+  },
+  "silk-flow": {
+    "name": "流体丝绸",
+    "family": "fields",
+    "series": "数学生成",
+    "variant": 2,
+    "music": "drift",
+    "palette": [
+      "#190d29",
+      "#52136b",
+      "#bb3199",
+      "#ff8155",
+      "#fff0ab"
+    ]
+  },
+  "lissajous": {
+    "name": "谐振曲线",
+    "family": "fields",
+    "series": "数学生成",
+    "variant": 3,
+    "music": "drift",
+    "palette": [
+      "#0a0e1a",
+      "#1e3862",
+      "#5d65ed",
+      "#54fcff",
+      "#f3efff"
+    ]
+  },
+  "bauhaus": {
+    "name": "包豪斯",
+    "family": "print",
+    "series": "海报印刷",
+    "variant": 0,
+    "music": "breakbeat",
+    "palette": [
+      "#f1e6c7",
+      "#16273b",
+      "#2360a0",
+      "#db4126",
+      "#eeb433"
+    ]
+  },
+  "risograph": {
+    "name": "孔版叠印",
+    "family": "print",
+    "series": "海报印刷",
+    "variant": 1,
+    "music": "breakbeat",
+    "palette": [
+      "#f4e9d8",
+      "#101552",
+      "#3454ee",
+      "#fe436e",
+      "#feab42"
+    ]
+  },
+  "memphis": {
+    "name": "孟菲斯",
+    "family": "print",
+    "series": "海报印刷",
+    "variant": 2,
+    "music": "breakbeat",
+    "palette": [
+      "#f6dc55",
+      "#172045",
+      "#8965fa",
+      "#fd5783",
+      "#42cdd0"
+    ]
+  },
+  "suprematism": {
+    "name": "构成主义",
+    "family": "print",
+    "series": "海报印刷",
+    "variant": 3,
+    "music": "breakbeat",
+    "palette": [
+      "#eeead8",
+      "#131419",
+      "#215889",
+      "#d62221",
+      "#e2a939"
+    ]
+  },
+  "swiss": {
+    "name": "瑞士国际主义",
+    "family": "type",
+    "series": "动态字体",
+    "variant": 0,
+    "music": "pulse",
+    "palette": [
+      "#e64025",
+      "#131313",
+      "#2e160f",
+      "#f1bd56",
+      "#fff7dd"
+    ]
+  },
+  "brutal": {
+    "name": "新粗野",
+    "family": "type",
+    "series": "动态字体",
+    "variant": 1,
+    "music": "pulse",
+    "palette": [
+      "#151517",
+      "#c6fa26",
+      "#292a2a",
+      "#ff553b",
+      "#f3f4e3"
+    ]
+  },
+  "editorial": {
+    "name": "时装刊物",
+    "family": "type",
+    "series": "动态字体",
+    "variant": 2,
+    "music": "pulse",
+    "palette": [
+      "#f6e9d6",
+      "#8e483f",
+      "#301918",
+      "#cb8252",
+      "#110e11"
+    ]
+  },
+  "kinetic": {
+    "name": "动力字阵",
+    "family": "type",
+    "series": "动态字体",
+    "variant": 3,
+    "music": "pulse",
+    "palette": [
+      "#17103e",
+      "#5431bb",
+      "#866bff",
+      "#fd669d",
+      "#f8ebdc"
+    ]
+  },
+  "pixel-forest": {
+    "name": "像素密林",
+    "family": "pixels",
+    "series": "像素世界",
+    "variant": 0,
+    "music": "arcade",
+    "palette": [
+      "#88d6ba",
+      "#49888c",
+      "#1d5154",
+      "#0c3039",
+      "#fff098"
+    ]
+  },
+  "arcade-run": {
+    "name": "街机飞行",
+    "family": "pixels",
+    "series": "像素世界",
+    "variant": 1,
+    "music": "arcade",
+    "palette": [
+      "#151043",
+      "#712495",
+      "#fd5c98",
+      "#ffdf3d",
+      "#5efdec"
+    ]
+  },
+  "handheld": {
+    "name": "掌机四阶",
+    "family": "pixels",
+    "series": "像素世界",
+    "variant": 2,
+    "music": "arcade",
+    "palette": [
+      "#cdec87",
+      "#93bc56",
+      "#437750",
+      "#183d39",
+      "#ddfa9c"
+    ]
+  },
+  "voxel-town": {
+    "name": "等距小镇",
+    "family": "pixels",
+    "series": "像素世界",
+    "variant": 3,
+    "music": "arcade",
+    "palette": [
+      "#202354",
+      "#4b5594",
+      "#748afa",
+      "#f0826b",
+      "#fff0af"
+    ]
+  },
+  "guilloche": {
+    "name": "玑镂花纹",
+    "family": "loom",
+    "series": "手工纹样",
+    "variant": 0,
+    "music": "pluck",
+    "palette": [
+      "#051b32",
+      "#1b4260",
+      "#6eb5cd",
+      "#d9a857",
+      "#fbe6b2"
+    ]
+  },
+  "weave": {
+    "name": "织物格纹",
+    "family": "loom",
+    "series": "手工纹样",
+    "variant": 1,
+    "music": "pluck",
+    "palette": [
+      "#23201f",
+      "#8c2927",
+      "#d85032",
+      "#e0ad5b",
+      "#f0d6ae"
+    ]
+  },
+  "kaleido": {
+    "name": "万花镜",
+    "family": "loom",
+    "series": "手工纹样",
+    "variant": 2,
+    "music": "pluck",
+    "palette": [
+      "#210e39",
+      "#80378c",
+      "#df4d82",
+      "#ffa464",
+      "#fcf4ab"
+    ]
+  },
+  "stained-glass": {
+    "name": "彩窗镶嵌",
+    "family": "loom",
+    "series": "手工纹样",
+    "variant": 3,
+    "music": "pluck",
+    "palette": [
+      "#111533",
+      "#193766",
+      "#1da9b3",
+      "#e54450",
+      "#f2cd66"
+    ]
+  },
+  "radar": {
+    "name": "雷达回波",
+    "family": "instrument",
+    "series": "科幻仪表",
+    "variant": 0,
+    "music": "pulse",
+    "palette": [
+      "#021815",
+      "#0e4632",
+      "#22835d",
+      "#a1ff4f",
+      "#d0fff4"
+    ]
+  },
+  "blueprint": {
+    "name": "蓝图制图",
+    "family": "instrument",
+    "series": "科幻仪表",
+    "variant": 1,
+    "music": "pulse",
+    "palette": [
+      "#0b3875",
+      "#1559a2",
+      "#5195cd",
+      "#ffd666",
+      "#f4f5ea"
+    ]
+  },
+  "hud": {
+    "name": "锁定视野",
+    "family": "instrument",
+    "series": "科幻仪表",
+    "variant": 2,
+    "music": "pulse",
+    "palette": [
+      "#041620",
+      "#11525e",
+      "#20b8b8",
+      "#ff6e41",
+      "#b2fcff"
+    ]
+  },
+  "oscilloscope": {
+    "name": "电子示波",
+    "family": "instrument",
+    "series": "科幻仪表",
+    "variant": 3,
+    "music": "pulse",
+    "palette": [
+      "#0b1016",
+      "#21322e",
+      "#78ae6d",
+      "#b9ff53",
+      "#e2ffbb"
+    ]
+  },
+  "arcade-arch": {
+    "name": "拱廊光影",
+    "family": "architecture",
+    "series": "空间建筑",
+    "variant": 0,
+    "music": "ambient",
+    "palette": [
+      "#c66a51",
+      "#e2a570",
+      "#f2cf9d",
+      "#37536a",
+      "#fff4cf"
+    ]
+  },
+  "stairs": {
+    "name": "阶梯迷宫",
+    "family": "architecture",
+    "series": "空间建筑",
+    "variant": 1,
+    "music": "ambient",
+    "palette": [
+      "#e1d3bd",
+      "#887bac",
+      "#524581",
+      "#ef855c",
+      "#f4e8d6"
+    ]
+  },
+  "desert": {
+    "name": "黄沙孤塔",
+    "family": "architecture",
+    "series": "空间建筑",
+    "variant": 2,
+    "music": "ambient",
+    "palette": [
+      "#da7042",
+      "#e7a96b",
+      "#9c4937",
+      "#49273a",
+      "#fff8c7"
+    ]
+  },
+  "tunnel": {
+    "name": "无尽隧道",
+    "family": "architecture",
+    "series": "空间建筑",
+    "variant": 3,
+    "music": "ambient",
+    "palette": [
+      "#090922",
+      "#253172",
+      "#9d55f1",
+      "#ff5684",
+      "#67fded"
+    ]
+  },
+  "prism": {
+    "name": "光谱折射",
+    "family": "light",
+    "series": "光学实验",
+    "variant": 0,
+    "music": "drift",
+    "palette": [
+      "#0b1020",
+      "#384273",
+      "#6997ff",
+      "#f35ca9",
+      "#fff8d3"
+    ]
+  },
+  "bokeh": {
+    "name": "镜头散景",
+    "family": "light",
+    "series": "光学实验",
+    "variant": 1,
+    "music": "drift",
+    "palette": [
+      "#1c1236",
+      "#70275a",
+      "#c5536e",
+      "#f28c57",
+      "#fff3bf"
+    ]
+  },
+  "vinyl": {
+    "name": "黑胶音轨",
+    "family": "light",
+    "series": "光学实验",
+    "variant": 2,
+    "music": "drift",
+    "palette": [
+      "#131013",
+      "#202331",
+      "#645860",
+      "#ff4635",
+      "#ffe7a7"
+    ]
+  },
+  "halftone": {
+    "name": "波普网点",
+    "family": "light",
+    "series": "光学实验",
+    "variant": 3,
+    "music": "drift",
+    "palette": [
+      "#ffca40",
+      "#250e36",
+      "#54229b",
+      "#e73664",
+      "#fffcc4"
+    ]
+  },
+  "porcelain": {
+    "name": "白瓷器物",
+    "family": "matter",
+    "series": "三维雕塑",
+    "variant": 0,
+    "music": "ambient",
+    "palette": [
+      "#d1c6b0",
+      "#305771",
+      "#c4e4ed",
+      "#b48a40",
+      "#fffff6"
+    ]
+  },
+  "chrome": {
+    "name": "铬金结环",
+    "family": "matter",
+    "series": "三维雕塑",
+    "variant": 1,
+    "music": "ambient",
+    "palette": [
+      "#080919",
+      "#313766",
+      "#aac4ee",
+      "#ff76ba",
+      "#ffffff"
+    ]
+  },
+  "crystal": {
+    "name": "切面晶体",
+    "family": "matter",
+    "series": "三维雕塑",
+    "variant": 2,
+    "music": "ambient",
+    "palette": [
+      "#16072b",
+      "#5937a0",
+      "#9655ff",
+      "#63ebfc",
+      "#f5fff5"
+    ]
+  },
+  "candy": {
+    "name": "软糖胶囊",
+    "family": "matter",
+    "series": "三维雕塑",
+    "variant": 3,
+    "music": "ambient",
+    "palette": [
+      "#f2bbae",
+      "#ff677e",
+      "#7862da",
+      "#41c8ee",
+      "#fff8ba"
+    ]
+  },
+  "orrery": {
+    "name": "黄铜星仪",
+    "family": "kinetics",
+    "series": "三维机械",
+    "variant": 0,
+    "music": "breakbeat",
+    "palette": [
+      "#111931",
+      "#294269",
+      "#509aaa",
+      "#e6a048",
+      "#fff2ac"
+    ]
+  },
+  "helix": {
+    "name": "双螺旋",
+    "family": "kinetics",
+    "series": "三维机械",
+    "variant": 1,
+    "music": "breakbeat",
+    "palette": [
+      "#031524",
+      "#293d68",
+      "#57edff",
+      "#fc4a7b",
+      "#fff7f4"
+    ]
+  },
+  "wave-cubes": {
+    "name": "方阵波浪",
+    "family": "kinetics",
+    "series": "三维机械",
+    "variant": 2,
+    "music": "breakbeat",
+    "palette": [
+      "#201244",
+      "#6633b9",
+      "#825dff",
+      "#fe6a61",
+      "#fce6bb"
+    ]
+  },
+  "gyroscope": {
+    "name": "霓虹陀螺",
+    "family": "kinetics",
+    "series": "三维机械",
+    "variant": 3,
+    "music": "breakbeat",
+    "palette": [
+      "#0c1124",
+      "#243a59",
+      "#52f0dd",
+      "#f4904b",
+      "#f8fffe"
+    ]
+  },
+  "torus-pulse": {
+    "name": "扭转圆环",
+    "family": "sculpt",
+    "series": "三维实验",
+    "variant": 0,
+    "music": "arcade",
+    "palette": [
+      "#f1dbba",
+      "#213a4a",
+      "#ed5c39",
+      "#26859b",
+      "#ffffed"
+    ]
+  },
+  "paper-fan": {
+    "name": "折纸风轮",
+    "family": "sculpt",
+    "series": "三维实验",
+    "variant": 1,
+    "music": "arcade",
+    "palette": [
+      "#302449",
+      "#592f69",
+      "#fa7484",
+      "#f3be57",
+      "#fff9df"
+    ]
+  },
+  "atom": {
+    "name": "原子轨道",
+    "family": "sculpt",
+    "series": "三维实验",
+    "variant": 2,
+    "music": "arcade",
+    "palette": [
+      "#051a21",
+      "#0a6757",
+      "#20c49a",
+      "#afe152",
+      "#ebfff5"
+    ]
+  },
+  "monolith": {
+    "name": "悬浮方碑",
+    "family": "sculpt",
+    "series": "三维实验",
+    "variant": 3,
+    "music": "arcade",
+    "palette": [
+      "#191022",
+      "#4c2440",
+      "#994162",
+      "#f59d63",
+      "#fff3b9"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "size": "1920x1080",
+  "fps": "30",
+  "duration": "6",
+  "mode": "hybrid",
+  "seed": 233,
+  "quality": "final",
+  "samples": 1,
+  "shutter": 0.5,
+  "scale": 1,
+  "scene": "scene.js",
+  "audio": {
+    "synth": true,
+    "gain": 0.85,
+    "tracks": []
+  }
+}
