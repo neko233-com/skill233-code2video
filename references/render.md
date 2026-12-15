@@ -2,7 +2,7 @@
 
 ## 初始化和复用
 
-`scripts/create.py` 将 assets/project 复制到空目录。传 --setup 立即安装，也可在项目中执行 `python render.py setup`。默认由 npm ci 读取锁文件，由 playwright-core 安装匹配的独立 Chromium headless shell。已有兼容浏览器可设置 C2V_BROWSER 为独立可执行文件路径。不要连接用户日常浏览会话。初次安装需要可用的包源和浏览器下载源或本地缓存。
+`scripts/create.py --title "标题"` 在 `output/标题/` 创建工程（也接受 `output/...` 路径；不允许散落根目录），并写入 README/PROMPT/plan；传 `--dimension`、`--style`、`--model`、`--size`、`--duration`、`--fps`、`--music` 会写入配置与提示词。传 `--setup` 立即安装，也可在项目中执行 `python render.py setup`。默认由 npm ci 读取锁文件，由 playwright-core 安装匹配的独立 Chromium headless shell。已有兼容浏览器可设置 C2V_BROWSER 为独立可执行文件路径。不要连接用户日常浏览会话。初次安装需要可用的包源和浏览器下载源或本地缓存。
 
 FFmpeg 按 FFMPEG 环境变量、imageio-ffmpeg、PATH 的顺序查找。ffprobe 按 FFPROBE、PATH、项目 npm 包查找。Windows 缺 FFmpeg 时可用以下命令，后续将 python 换成该解释器。
 
@@ -26,7 +26,7 @@ python -m venv .venv
 | --fps 60 | 正整数、小数或分数。29.97 是精确十进制 29.97，需要 NTSC 时使用 30000/1001 或 60000/1001。 |
 | --duration 6 | 以秒为单位，帧数取最接近的整数，恰好半帧向上。实际秒数是帧数除以 fps。在命令行可改用 --frames 180 锁定帧数。 |
 | --frame 30 | 提取单帧 PNG，帧索引从 0 至 N−1。--alpha 请求透明背景，场景绘制函数需要自行跳过背景。 |
-| --mode 2d、3d、hybrid | 示例分别启用路径绘制、立体模型、三维与二维合成。自定义模块要显式读取 mode 决定画法。 |
+| --mode 2d、2.5d、3d、hybrid | 2d 平面绘制；2.5d 多层 Canvas2D 视差（模板 parallax.js）；3d 立体模型；hybrid 三维与二维合成。自定义模块要显式读取 mode 决定画法。 |
 | --scene signal.js | 选择独立 ES 模块。可以在配置中加任意场景参数，create 收到配置对象。 |
 | --quality draft、final、master | 草稿使用 JPEG 中间帧，成片和高质量版使用 PNG 中间帧。H.264 的 CRF 分别为 21、16、12。master 仍有损。需要无损或透明中间件时用 PNG 帧序列或另配编码器。 |
 | --scale 1.5 | 内部空间超采样。从真实目标画布绘制并降采样。运行成本大致随倍率平方增长。 |

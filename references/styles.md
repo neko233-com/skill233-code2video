@@ -25,6 +25,7 @@
 
 ```powershell
 python render.py styles
+python ../scripts/prompt.py --style rain-city --model deepseek   # 风格简报 + 实现要点 + 模型提示词
 python render.py key.png --frame 36 --size 540x960 --style moon-gate --title "归山" --subtitle "山色入夜"
 python render.py intro.mp4 --style contour --palette "0b132b,1c2541,3a506b,5bc0be,e3fff7" --speed 1.3 --music drift --duration 5
 ```

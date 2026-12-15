@@ -1,4 +1,4 @@
 interface:
   display_name: "Code2Video 233"
-  short_description: "64 套动态风格，用代码自绘 2D、建模 3D、编排转场与配乐并输出成片"
-  default_prompt: "使用 $skill233-code2video 制作一段原创视频，缺失的素材直接用代码绘制或建模，按指定画幅和帧率交付成片及可重渲染工程。"
+  short_description: "GPT/DeepSeek 分流、2D→2.5D→3D、64 风格提示词，工程化输出到 output/<标题>/，支持 GitHub 镜像自更新"
+  default_prompt: "使用 $skill233-code2video 先检查技能更新；按模型分流与 2D/2.5D/3D 维度，在 output/<标题>/ 下创作并渲染原创视频，交付成片、封面、QC 与可重渲染工程。"

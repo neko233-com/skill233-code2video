@@ -2,13 +2,15 @@
 
 **用代码画出第一帧，再让它动起来。** 一个可安装到 Codex 的视频创作技能，也是一套可独立运行的本地渲染工程。
 
-**64 animated scenes · 16 visual families · 7 synthesized scores · Canvas 2D + Three.js**
+**64 animated scenes · 16 visual families · 7 synthesized scores · 2D / 2.5D / 3D · GPT & DeepSeek routing**
+
+> **v2.0**：每个视频工程化产出到 `output/<标题>/`（`create.py --title` 强制）；`prompt.py` 提供 64 风格提示词并按 GPT/DeepSeek 分流；`render.py --mode 2.5d` 支持多层视差；首次对话可用 `scripts/update.py` 经 GitHub 镜像自更新（见 SKILL.md 与 CHANGELOG.md）。
 
 <p align="center"><img src="docs/reel.gif" width="640" alt="十镜实渲预览，浪潮、落樱、雨城、星环、金属、波动方阵与动态排版"></p>
 
 Write scenes in JavaScript, render individual frames or full films locally, and inspect the encoded result. The preview above comes from [a 15-second timeline](assets/project/reel.json). No hosted video generation API or API key is needed.
 
-[风格图鉴](#风格图鉴) · [镜头与转场](references/styles.md) · [自绘与建模](references/art.md) · [音轨与输出](references/render.md) · [分镜与审片](references/direction.md)
+[风格图鉴](#风格图鉴) · [模型分流](references/model-routing.md) · [维度指南](references/dimension.md) · [风格提示词](references/style-prompts.md) · [镜头与转场](references/styles.md) · [自绘与建模](references/art.md) · [音轨与输出](references/render.md) · [分镜与审片](references/direction.md)
 
 ## 第一支片
 
@@ -18,8 +20,9 @@ Write scenes in JavaScript, render individual frames or full films locally, and 
 git clone https://github.com/neko233-com/skill233-code2video.git
 cd skill233-code2video
 python -m pip install imageio-ffmpeg
-python scripts/create.py ../my-film --setup
-cd ../my-film
+python scripts/prompt.py --style great-wave --model gpt   # 查询风格提示词
+python scripts/create.py --title "潮生" --style great-wave --dimension 2.5d --model gpt --setup
+cd output/潮生
 python render.py cover.png --style great-wave --size 540x960 --frame 30 --title "潮生"
 python render.py reel.mp4 --sequence reel.json --duration 15 --size 1280x720 --fps 30 --music pulse
 ```
@@ -84,9 +87,9 @@ python render.py verify reel.mp4
 
 ```sh
 python -m pip install "Pillow>=10.1" imageio-ffmpeg
-python scripts/create.py .work/test --setup
-python tests/smoke.py .work/test
-python tests/gallery.py .work/test --write
+python scripts/create.py output/_test --setup
+python tests/smoke.py output/_test
+python tests/gallery.py output/_test --write
 ```
 
 测试覆盖 64 套风格在两个画幅各三个时间点的绘制、非空与运动检查，以及七种配乐、分数帧率、透明 PNG、转场、多重采样、错误参数与防覆盖。字体、GPU 和系统差异可能影响像素。实际交付前仍需检查主体动作、字幕和混音。

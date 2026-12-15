@@ -15,3 +15,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 assets/project/media/*
+.skill-manifest.json
+output/

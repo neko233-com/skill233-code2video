@@ -30,6 +30,8 @@ export async function create({ctx:c,w,h,seed,canvas,alpha,mode}) {
 
 **3D**　使用 Three.js 的真实网格、材质和相机。koi.js 演示参数曲面、顶点颜色、游动相位与实时法线。按需要用曲线放样、LatheGeometry、TubeGeometry、BufferGeometry、InstancedMesh、CanvasTexture 等建模。先验证剪影，再修正拓扑、法线、厚度、材质粗糙度和接触阴影。相机视角与画幅匹配，视差、遮挡和投影来自同一场景。角色动作按身体结构考虑惯性、重量、关节限制和道具碰撞，避免整张图平移变形代替表演。
 
+**2.5D**　用多层 Canvas2D 平面（天空/远山/中景/主体/前景）配合虚拟相机平移、缩放与轻微旋转做出纵深。模板 `parallax.js` 提供 `parallax(c, {t,w,h,layers,camera})`：每层带 `depth`，可叠雾、景深模糊、暗角与光斑。每层预留 10%-20% 出血，镜头位移不超过出血；远层低对比偏冷，近层高对比高饱和。`--mode 2.5d` 会启用 parallaxDemo，新工程替换为自己的层即可。
+
 ```js
 import * as THREE from 'three'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'

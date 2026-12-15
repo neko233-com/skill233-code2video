@@ -82,6 +82,10 @@ with tempfile.TemporaryDirectory() as folder:
     still = path / "koi.png"
     cli(still, "--alpha", "--mode", "3d", "--size", "360x360", "--frame", 8)
     assert Image.open(still).getchannel("A").getextrema() == (0, 255)
+    layer = path / "parallax.png"
+    cli(layer, "--mode", "2.5d", "--size", "320x180", "--frame", 12)
+    image = Image.open(layer).convert("RGB")
+    assert image.size == (320, 180) and len(image.getcolors(320 * 180) or []) > 40
     cli(
         path / "mix.mp4",
         "--sequence",
@@ -100,5 +104,5 @@ with tempfile.TemporaryDirectory() as folder:
     cli(path / "bad.mp4", "--style", "radar", "--palette", "fff", fail=True)
     cli(path / "bad.mp4", "--sequence", "reel.json", "--duration", 6, fail=True)
     print(
-        "OK: 7 scores, rational fps, verification, overwrite guard, alpha, sequence, invalid inputs"
+        "OK: 7 scores, rational fps, verification, overwrite guard, alpha, 2.5d parallax, sequence, invalid inputs"
     )

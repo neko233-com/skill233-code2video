@@ -1,5 +1,6 @@
 // Original demo. Replace the art direction, camera and choreography for each brief.
 import { koi } from './koi.js';
+import { parallaxDemo } from './parallax.js';
 const { PI, sin, cos, max, min, exp } = Math,
   T = 2 * PI;
 function stream(seed) {
@@ -10,6 +11,7 @@ function stream(seed) {
   };
 }
 export async function create(o) {
+  if (o.mode === '2.5d') return parallaxDemo(o);
   const { ctx: c, w, h, canvas, mode, alpha, seed } = o,
     D = min(w, h),
     tall = w / h < 1.55;

@@ -129,8 +129,8 @@ def spec(a):
     )
     if n < 1:
         raise ValueError("Duration must reach one frame")
-    if cfg["mode"] not in ("2d", "3d", "hybrid"):
-        raise ValueError("mode must be 2d, 3d or hybrid")
+    if cfg["mode"] not in ("2d", "2.5d", "3d", "hybrid"):
+        raise ValueError("mode must be 2d, 2.5d, 3d or hybrid")
     if cfg["quality"] not in ("draft", "final", "master"):
         raise ValueError("Unknown quality")
     samples = int(cfg["samples"])
@@ -541,7 +541,7 @@ def main():
     p.add_argument("--palette", help="Five comma-separated hex RGB colors")
     p.add_argument("--speed", type=float, help="Style animation speed multiplier")
     p.add_argument("--music", choices=MUSIC)
-    p.add_argument("--mode", choices=["2d", "3d", "hybrid"])
+    p.add_argument("--mode", choices=["2d", "2.5d", "3d", "hybrid"])
     p.add_argument("--quality", choices=["draft", "final", "master"])
     p.add_argument("--config", default="config.json")
     a = p.parse_args()
@@ -550,7 +550,7 @@ def main():
     elif a.output == "styles":
         for slug, info in catalog().items():
             print(
-                f"{slug:18} {info['family']:15} {info['music']:10} {info['series']} / {info['name']}"
+                f"{slug:18} {info['family']:15} {info['music']:10} {info.get('dimension', '2d'):5} {info['series']} / {info['name']}"
             )
     elif a.output == "verify":
         if not a.input:
