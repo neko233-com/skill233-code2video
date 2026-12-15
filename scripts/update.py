@@ -301,7 +301,7 @@ def main() -> int:
     if args.check or (not args.apply and not args.auto):
         if newer:
             print(f"UPDATE_AVAILABLE {latest} (current {local})")
-        elif not quiet:
+        else:
             print(f"UP_TO_DATE {local}")
         return 0
     if not newer and not args.force:

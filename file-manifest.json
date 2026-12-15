@@ -208,8 +208,8 @@
     },
     {
       "path": "scripts/update.py",
-      "size": 13162,
-      "sha256": "fd1a4182eaba3c4238f473e4978b0b382a4092996aa632a21a939ca91ca57641"
+      "size": 13152,
+      "sha256": "e2b82bca30d7c8fdb3b6759a8f8b2dcfe89b76188185c92aa365c89d446b994f"
     },
     {
       "path": "SKILL.md",
