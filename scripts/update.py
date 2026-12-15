@@ -23,6 +23,7 @@ import re
 import shutil
 import sys
 import tempfile
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -94,6 +95,12 @@ def fetch(url: str, timeout: float) -> bytes:
         return response.read()
 
 
+def bust(url: str) -> str:
+    """Bypass mirror/branch caches so a just-published manifest is visible."""
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}cb={int(time.time() * 1000)}"
+
+
 def safe_rel(path: str) -> Path:
     rel = Path(path.replace("\\", "/"))
     if rel.is_absolute() or any(part in ("..", "") for part in rel.parts):
@@ -121,7 +128,7 @@ def fetch_manifest(repo: str, branch: str, timeout: float) -> tuple[dict, str]:
     candidates: dict[str, tuple[dict, str]] = {}
     errors: list[str] = []
     for template in raw_templates():
-        url = template.format(repo=repo, branch=branch, path=MANIFEST)
+        url = bust(template.format(repo=repo, branch=branch, path=MANIFEST))
         try:
             data = json.loads(fetch(url, timeout).decode("utf-8-sig"))
             if valid_manifest(data):
@@ -142,7 +149,7 @@ def download_one(repo: str, branch: str, path: str, entry: dict, timeout: float)
     rel = safe_rel(path)
     last_error = ""
     for template in raw_templates():
-        url = template.format(repo=repo, branch=branch, path=rel.as_posix())
+        url = bust(template.format(repo=repo, branch=branch, path=rel.as_posix()))
         try:
             data = fetch(url, timeout)
             if len(data) != int(entry["size"]):
@@ -181,7 +188,7 @@ def fetch_archive(repo: str, branch: str, entries: list[dict], timeout: float) -
 
     last = "archive fallback failed"
     for template in ARCHIVE_TEMPLATES:
-        url = template.format(repo=repo, branch=branch)
+        url = bust(template.format(repo=repo, branch=branch))
         try:
             data = fetch(url, timeout * 2)
             with zipfile.ZipFile(io.BytesIO(data)) as archive:
