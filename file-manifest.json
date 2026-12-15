@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -18,8 +18,8 @@
     },
     {
       "path": "assets/project/capture.mjs",
-      "size": 3684,
-      "sha256": "950afb061050b16ae9bb339b28751ce69744aa1990344620a9a22845f480e3e7"
+      "size": 4299,
+      "sha256": "a3c8c7b194b2f56691cb8548bd7469c9cd2f88804fa4e146528d1762ea3c52de"
     },
     {
       "path": "assets/project/config.json",
@@ -108,8 +108,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 1129,
-      "sha256": "959481ec1cd2e2b713ec3d8de06eb0d25eb6ad187efcab3afc3918e6109edd65"
+      "size": 1520,
+      "sha256": "a0a85b3292cd8d3bdce81968956adc2cad614418940b59de5b0fa8dda74bbe32"
     },
     {
       "path": "docs/reel.gif",
@@ -229,7 +229,7 @@
     {
       "path": "VERSION",
       "size": 6,
-      "sha256": "c28fcca53637bc88e124af1725df13cb98c69dedefd62fb3cdbe1cdb6b760624"
+      "sha256": "fe840f52fb5578d3f77eb497115eb02c6036601c3a53e60df7995c7276baa77a"
     }
   ]
 }

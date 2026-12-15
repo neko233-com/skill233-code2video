@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 — 2026-12-15
+
+- 修复 `capture.mjs`（模板 `assets/project/capture.mjs`）：当 `node_modules` 是指向工程外的 Junction/符号链接时，仅对 `/node_modules/` 请求追加真实路径基址校验，其余路径仍限制在工程根内；解决 `npm install` + Junction 场景下 Three.js 场景加载时报 `Failed to fetch dynamically imported module` 的问题。
+
 ## 2.0.0 — 2026-12-15
 
 - 工程化输出：`scripts/create.py --title` 强制 `output/<标题>/`，自动生成 README / PROMPT / plan，支持 `--style`、`--dimension`、`--model`、`--size`、`--duration`、`--fps`、`--music`。

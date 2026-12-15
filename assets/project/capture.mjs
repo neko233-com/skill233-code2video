@@ -26,11 +26,27 @@ try {
         body: '<!doctype html><meta charset=utf-8><script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><body></body>',
       });
     try {
-      const file = fs.realpathSync(path.resolve(root, '.' + decodeURIComponent(url.pathname)));
-      const rel = path.relative(root, file);
-      if (rel.startsWith('..') || path.isAbsolute(rel) || !fs.statSync(file).isFile())
-        return route.abort();
-      return route.fulfill({ path: file });
+      const pathname = decodeURIComponent(url.pathname);
+      const bases = [root];
+      // node_modules may be a junction/symlink pointing outside the project root
+      if (pathname.startsWith('/node_modules/')) {
+        try {
+          bases.push(fs.realpathSync(path.resolve(root, 'node_modules')));
+        } catch {}
+      }
+      for (const base of bases) {
+        try {
+          const rel0 =
+            pathname.startsWith('/node_modules/') && base !== root
+              ? pathname.slice('/node_modules'.length)
+              : pathname;
+          const file = fs.realpathSync(path.resolve(base, '.' + rel0));
+          const rel = path.relative(base, file);
+          if (!rel.startsWith('..') && !path.isAbsolute(rel) && fs.statSync(file).isFile())
+            return route.fulfill({ path: file });
+        } catch {}
+      }
+      return route.fulfill({ status: 404, body: 'Missing local asset' });
     } catch {
       return route.fulfill({ status: 404, body: 'Missing local asset' });
     }
